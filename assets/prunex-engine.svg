@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="222" viewBox="0 0 920 222" role="img" aria-labelledby="title">
+  <title id="title">Prunex engine architecture. The C++20 search engine connects to UCI, Windows desktop, and browser WebAssembly.</title>
+  <defs>
+    <pattern id="board" width="24" height="24" patternUnits="userSpaceOnUse">
+      <rect width="24" height="24" fill="#263245"/>
+      <path d="M0 0h12v12H0zm12 12h12v12H12z" fill="#46536b"/>
+    </pattern>
+  </defs>
+  <rect x=".5" y=".5" width="919" height="221" rx="15.5" fill="#101824" stroke="#526177"/>
+  <path d="M0 41h920" stroke="#526177" stroke-opacity=".68"/>
+  <circle cx="23" cy="21" r="4" fill="#f1849b"/>
+  <text x="38" y="27" fill="#c5cfe1" font-family="ui-monospace,Consolas,monospace" font-size="18" letter-spacing=".7">PRUNEX / ENGINE ARCHITECTURE</text>
+  <rect x="26" y="80" width="96" height="96" rx="4" fill="url(#board)"/>
+  <path d="M62 152h36v-6h-7l-6-9-2-17 5-9-2-8-7 7-10-2-8 9-6 9 6 5 11-5 1 9-8 10h-3z"
+        fill="#f29bad" stroke="#101824" stroke-width="2" stroke-linejoin="round"/>
+  <g fill="#192639" stroke="#52647e">
+    <rect x="146" y="82" width="285" height="92" rx="9"/>
+    <rect x="536" y="54" width="357" height="42" rx="8"/>
+    <rect x="536" y="107" width="357" height="42" rx="8"/>
+    <rect x="536" y="160" width="357" height="42" rx="8"/>
+  </g>
+  <path d="M431 128h66m0-53v106m0-106h39m-39 53h39m-39 53h39" fill="none" stroke="#df7e94" stroke-width="1.6"/>
+  <g fill="#f1849b">
+    <circle cx="497" cy="75" r="3"/>
+    <circle cx="497" cy="128" r="3"/>
+    <circle cx="497" cy="181" r="3"/>
+  </g>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <text x="165" y="120" fill="#f0f4fa" font-size="29" font-weight="700">C++20 engine</text>
+    <text x="166" y="149" fill="#b8c6da" font-size="21">Move generation · Search</text>
+    <g fill="#e6edf7" font-size="24" font-weight="600">
+      <text x="557" y="83">UCI interface</text>
+      <text x="557" y="136">Windows desktop</text>
+      <text x="557" y="189">Browser / WebAssembly</text>
+    </g>
+  </g>
+</svg>

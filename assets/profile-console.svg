@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="286" viewBox="0 0 920 286" role="img" aria-labelledby="title">
+  <title id="title">Mohamed Mostafa, aerospace and software</title>
+  <defs>
+    <linearGradient id="surface" x2="1" y2="1">
+      <stop stop-color="#101826"/>
+      <stop offset="1" stop-color="#171521"/>
+    </linearGradient>
+    <radialGradient id="scope">
+      <stop stop-color="#9e314b" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#9e314b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="trace">
+      <stop stop-color="#78465a"/>
+      <stop offset=".59" stop-color="#f4849a"/>
+      <stop offset="1" stop-color="#e4617d"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#8695af" stroke-opacity=".12"/>
+    </pattern>
+    <clipPath id="panel"><rect width="920" height="286" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#panel)">
+    <rect width="920" height="286" fill="url(#surface)"/>
+    <rect x="558" width="362" height="286" fill="url(#grid)"/>
+    <ellipse cx="751" cy="135" rx="185" ry="152" fill="url(#scope)"/>
+    <path d="M35 80V35h45M840 35h45v45M35 206v45h45m760 0h45v-45"
+          fill="none" stroke="#9ba9c4" stroke-opacity=".32"/>
+    <path d="M558 35v216" stroke="#a9b5cc" stroke-opacity=".18"/>
+    <g transform="translate(726 142)" fill="none">
+      <circle r="30" stroke="#b5c4de" stroke-opacity=".6"/>
+      <circle r="63" stroke="#9db0ce" stroke-opacity=".25"/>
+      <circle r="99" stroke="#a8b9d6" stroke-opacity=".4" stroke-dasharray="2 6"/>
+      <path d="M-117 0h234M0-108v216" stroke="#aab9d2" stroke-opacity=".23"/>
+      <ellipse rx="118" ry="35" transform="rotate(-34)" stroke="#c8d4e9" stroke-opacity=".46"/>
+      <path d="M-97 68C-63 84 40 35 86-14c20-22 28-44 17-53" stroke="url(#trace)" stroke-width="3" stroke-linecap="round"/>
+      <path d="M0-29c-10 6-15 17-15 29s5 23 15 29m0-58c10 6 15 17 15 29s-5 23-15 29M-29 0h58" stroke="#a8b9d6" stroke-opacity=".35"/>
+    </g>
+    <g transform="translate(798 105) rotate(-35)">
+      <rect x="-15" y="-4" width="30" height="8" rx="1" fill="#996179"/>
+      <rect x="-25" y="-7" width="16" height="14" rx="2" fill="#303f59" stroke="#b5c2dc"/>
+      <rect x="9" y="-7" width="16" height="14" rx="2" fill="#303f59" stroke="#b5c2dc"/>
+      <path d="M-20-7V7m5-14V7M14-7V7m5-14V7" stroke="#8698b6"/>
+      <rect x="-8" y="-9" width="16" height="18" rx="3" fill="#ebedf7"/>
+      <circle r="3" fill="#a83d57"/>
+    </g>
+    <circle cx="629" cy="210" r="4" fill="#111826" stroke="#ef7890" stroke-width="2"/>
+    <path d="M62 76h24" stroke="#ec768c" stroke-width="3" stroke-linecap="round"/>
+    <text x="101" y="82" fill="#f29bad" font-family="ui-monospace,Consolas,monospace" font-size="19" letter-spacing="1.1">AEROSPACE / SOFTWARE</text>
+    <text x="60" y="145" fill="#f4f6fc" font-family="Segoe UI,Arial,sans-serif" font-size="61" font-weight="700" letter-spacing="-2">Mohamed</text>
+    <text x="60" y="206" fill="#f4f6fc" font-family="Segoe UI,Arial,sans-serif" font-size="61" font-weight="700" letter-spacing="-2">Mostafa</text>
+    <path d="M63 232h128" stroke="#75839c" stroke-opacity=".55"/>
+  </g>
+  <rect x=".5" y=".5" width="919" height="285" rx="17.5" fill="none" stroke="#536279"/>
+</svg>
