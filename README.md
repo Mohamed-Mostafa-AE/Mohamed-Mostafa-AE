@@ -4,7 +4,11 @@ I’m an aspiring aerospace engineer and software developer. I work across web d
 
 ## Selected work
 
-- **[Prunex](https://github.com/Mohamed-Mostafa-AE/Prunex)** — A C++20 chess engine with a UCI interface, a Windows desktop app, and a browser build powered by WebAssembly.
+### Prunex
+
+A C++20 chess engine with legal move generation, iterative-deepening search, and a UCI interface. The same engine powers a Windows desktop app and a WebAssembly build for the browser.
+
+[Play in your browser](https://prunex-play.vercel.app/) · [View the source](https://github.com/Mohamed-Mostafa-AE/Prunex) · [Read the search walkthrough](https://github.com/Mohamed-Mostafa-AE/Prunex/blob/main/docs/search-kernel.md)
 
 ## Skills
 
