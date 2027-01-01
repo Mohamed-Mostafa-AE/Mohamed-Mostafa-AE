@@ -1,8 +1,17 @@
 <p align="center">
-  <img src="assets/header-plain.svg" alt="Mohamed Mostafa — ASCII portrait, astronautics and software" width="100%">
+  <img src="assets/header-folded-signature.svg" alt="Mohamed Mostafa — ASCII portrait, aerospace and software" width="100%">
 </p>
 
-[Experience](#experience) · [Aerospace studies](#aerospace-studies) · [Engineering interests](#engineering-interests) · [Technical toolkit](#technical-toolkit) · [GitHub work](#github-work) · [Contact](#contact)
+[Pinned aerospace studies](#pinned-aerospace-studies) · [Experience](#experience) · [Engineering interests](#engineering-interests) · [Technical toolkit](#technical-toolkit) · [GitHub work](#github-work) · [Contact](#contact)
+
+## Pinned aerospace studies
+
+| [**AxisGuard**](aerospace/AxisGuard/README.md) | [**AeroMorph**](aerospace/AeroMorph/README.md) |
+| --- | --- |
+| Spacecraft attitude dynamics, reaction-wheel torque allocation and PID / anti-windup. | Coupled lifting-line aerodynamics, beam mechanics and wing-spar optimization. |
+| [CAD assembly](aerospace/AxisGuard/CAD/AG04_Wheels.FCStd) · [Control model](aerospace/AxisGuard/SOLVERS/pid_axis.py) · [Results](aerospace/AxisGuard/RESULTS/pid_metrics.csv) | [CAD assembly](aerospace/AeroMorph/CAD/AM12_Wing.FCStd) · [Coupled model](aerospace/AeroMorph/SOLVERS/aero.py) · [Results](aerospace/AeroMorph/RESULTS/load_study.csv) |
+
+<sub>AI-assisted computational engineering reference studies, including editable CAD and numerical verification; not validated flight systems or independent research claims.</sub>
 
 ## About me
 
@@ -15,15 +24,6 @@ I'm an aspiring aerospace engineer and software developer. I'm interested in how
 **CanSat · Egyptian Space Agency** — Modified Arduino onboard-computer firmware and worked with sensor data. Our team payload completed a 50-meter drop test with parachute deployment and onboard imaging.
 
 **Lumiere · Orbital-debris research** — Investigated computer-vision detection, localization and tracking, with attention to computational efficiency.
-
-## Aerospace studies
-
-Two software-only, AI-assisted engineering reference studies with editable CAD, reproducible code and numerical checks. These are conceptual models, not validated flight systems or claims of independent research.
-
-| Study | Technical investigation |
-| --- | --- |
-| [**AxisGuard — spacecraft attitude control**](aerospace/AxisGuard/README.md) | Quaternion dynamics, four-wheel constrained torque allocation, and a separate PID/anti-windup comparison. Includes a reaction-wheel CAD assembly, 32 allocation simulations and a reproducible one-axis test. |
-| [**AeroMorph — coupled wing-spar design**](aerospace/AeroMorph/README.md) | Lifting-line aerodynamics, beam bending/torsion, constrained spar sizing, and a 48-case load and resolution study. Includes native wing CAD and explicit design limits. |
 
 ## Engineering interests
 
