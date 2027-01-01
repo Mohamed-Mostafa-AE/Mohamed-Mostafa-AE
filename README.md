@@ -40,10 +40,21 @@ Tools and technologies I use or explore across engineering and software developm
   <img src="assets/toolkit-full.svg" alt="Engineering, computing, and software development toolkit. Text list follows.">
 </picture>
 
+**Aerospace and scientific-computing tools**
+
+<picture>
+  <source media="(max-width: 550px)" srcset="assets/aerospace-toolkit-compact.svg">
+  <img src="assets/aerospace-toolkit.svg" alt="FreeCAD, Simulink, NumPy, SciPy, LaTeX, GMAT, OpenFOAM, SU2, Gmsh, CalculiX, ParaView, GNU Octave">
+</picture>
+
+The reference studies include FreeCAD geometry and NumPy/SciPy numerical models; a Simulink model-builder script is provided but its runtime is unverified. LaTeX and additional aerospace tools are part of my learning interests, not claims of professional proficiency.
+
 <details>
 <summary>Toolkit as text</summary>
 
-- **Scientific computing** — MATLAB, Python, pandas, TensorFlow, PyTorch
+- **Scientific computing** — MATLAB, Python, NumPy, SciPy, pandas, TensorFlow, PyTorch
+- **CAD, simulation and technical documentation** — FreeCAD, Simulink, LaTeX
+- **Aerospace tools to explore** — GMAT, OpenFOAM, SU2, Gmsh, CalculiX, ParaView, GNU Octave
 - **Systems and embedded** — Linux, Arch Linux, Ubuntu, Bash, Git, Arduino, Qt, Selenium
 - **Programming** — C, C++, C#, Java, JavaScript
 - **Web and APIs** — HTML5, CSS3, React, Next.js, Quasar, Tailwind CSS, Node.js, Express
