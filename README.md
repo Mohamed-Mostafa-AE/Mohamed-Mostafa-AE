@@ -6,7 +6,7 @@
 
 ## About me
 
-I'm an aspiring aerospace engineer and software developer. I'm interested in how aircraft and spacecraft move, and in the software and hardware that help us model, test, and understand them.
+I'm an aspiring aerospace engineer and software developer interested in flight dynamics, spacecraft systems and scientific computing. My experience spans CanSat firmware, sensor data, UAV team work and computational modeling. I want to understand how engineering systems behave, how to test them, and how to improve them.
 
 ## Experience
 
@@ -51,6 +51,8 @@ I'm an aspiring aerospace engineer and software developer. I'm interested in how
 
 - [Public repositories](https://github.com/Mohamed-Mostafa-AE?tab=repositories)
 - [Merged pull requests in my public repositories](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AMohamed-Mostafa-AE+user%3AMohamed-Mostafa-AE+is%3Apublic&type=pullrequests)
+- [Engineering reference library](aerospace/README.md) — current CAD, flight-control and aerostructural studies, with reproducible tests and documented assumptions.
+- [Prunex](https://github.com/Mohamed-Mostafa-AE/Prunex) — free chess practice and learning platform with a C++20 engine.
 - [Orbital phasing exercise and verification](rendezvous/README.md) — interactive two-body mechanics illustration.
 
 ## Contact
