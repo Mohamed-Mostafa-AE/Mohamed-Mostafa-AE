@@ -6,10 +6,10 @@
 
 ## Pinned aerospace studies
 
-| [**AxisGuard**](aerospace/AxisGuard/README.md) | [**AeroMorph**](aerospace/AeroMorph/README.md) |
+| [**AxisGuard**](https://github.com/Mohamed-Mostafa-AE/AxisGuard) | [**AeroMorph**](https://github.com/Mohamed-Mostafa-AE/AeroMorph) |
 | --- | --- |
 | Spacecraft dynamics and nonlinear UAV flight control: 201 evaluation runs comparing PD, PID and anti-windup. | Coupled lifting-line aerodynamics, beam mechanics and wing-spar optimization. |
-| [UAV study](aerospace/AxisGuard/UAV/README.md) · [PID simulation](aerospace/AxisGuard/UAV/simulate.py) · [UAV results](aerospace/AxisGuard/UAV/RESULTS/summary.json) · [Spacecraft CAD](aerospace/AxisGuard/CAD/AG04_Wheels.FCStd) | [CAD assembly](aerospace/AeroMorph/CAD/AM12_Wing.FCStd) · [Coupled model](aerospace/AeroMorph/SOLVERS/aero.py) · [Results](aerospace/AeroMorph/RESULTS/load_study.csv) |
+| [UAV study](https://github.com/Mohamed-Mostafa-AE/AxisGuard/blob/main/UAV/README.md) · [PID simulation](https://github.com/Mohamed-Mostafa-AE/AxisGuard/blob/main/UAV/simulate.py) · [UAV results](https://github.com/Mohamed-Mostafa-AE/AxisGuard/blob/main/UAV/RESULTS/summary.json) · [Spacecraft CAD](https://github.com/Mohamed-Mostafa-AE/AxisGuard/blob/main/CAD/AG04_Wheels.FCStd) | [CAD assembly](https://github.com/Mohamed-Mostafa-AE/AeroMorph/blob/main/CAD/AM12_Wing.FCStd) · [Coupled model](https://github.com/Mohamed-Mostafa-AE/AeroMorph/blob/main/SOLVERS/aero.py) · [Results](https://github.com/Mohamed-Mostafa-AE/AeroMorph/blob/main/RESULTS/load_study.csv) |
 
 <sub>AI-assisted computational engineering reference studies, including editable CAD and numerical verification; not validated flight systems or independent research claims.</sub>
 
