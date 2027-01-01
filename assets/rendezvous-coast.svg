@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="460" viewBox="0 0 880 460" role="img">
+<rect width="880" height="460" rx="7" fill="#101012"/>
+<circle cx="260" cy="230" r="178.58783599999998" fill="#262a30" stroke="#565a60"/>
+<circle cx="260" cy="230" r="196.0" fill="none" stroke="#9a9ca1" stroke-width="2"/>
+<text x="226" y="235" fill="#999da4" font-family="monospace" font-size="14">EARTH</text>
+<path d="M50 230h420 M260 20v420" stroke="#44474d" stroke-dasharray="3 8"/>
+<ellipse cx="260.000" cy="230" rx="196.000" ry="196.000" fill="none" stroke="#ec6c83" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="429.74" cy="132.00" r="6" fill="#88d7e1" stroke="#101012" stroke-width="2"/>
+<circle cx="456.00" cy="230.00" r="6" fill="#ec6c83" stroke="#101012" stroke-width="2"/>
+<text x="510" y="80" fill="#ec6c83" font-family="monospace" font-size="24">COAST</text>
+<text x="510" y="134" fill="#d9d9dd" font-family="monospace" font-size="17">Time: 4.857 h</text>
+<text x="510" y="169" fill="#d9d9dd" font-family="monospace" font-size="17">Phase error: 30.00°</text>
+<text x="510" y="204" fill="#d9d9dd" font-family="monospace" font-size="17">Miss distance: 3623.5 km</text>
+<text x="510" y="240" fill="#d9d9dd" font-family="monospace" font-size="17">Minimum altitude: 621.9 km</text>
+<text x="510" y="295" fill="#ec6c83" font-family="monospace" font-size="17">●  Chaser at return</text>
+<text x="510" y="326" fill="#88d7e1" font-family="monospace" font-size="17">●  Target at return</text>
+<text x="510" y="380" fill="#999da4" font-family="monospace" font-size="15">Ideal two-body calculation</text>
+</svg>
