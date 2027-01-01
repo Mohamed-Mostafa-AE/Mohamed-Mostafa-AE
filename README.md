@@ -6,27 +6,28 @@
 
 ## About me
 
-I'm an aspiring aerospace engineer and software developer interested in the dynamics and control of aircraft and spacecraft.
+I'm an aspiring aerospace engineer and software developer interested in nonlinear dynamical systems, aerospace guidance and control, and computational mechanics.
 
-What fascinates me most is the relationship between a mathematical model and the physical system it describes. I like turning engineering questions into problems that can be simulated, tested, and refined.
+My central interest is the translation of physical phenomena into mathematical models: deriving governing equations, constructing numerical approximations, examining their convergence, and understanding the limits of their predictive validity.
 
 ## Experience
 
-**CanSat · Egyptian Space Agency** — Modified Arduino onboard-computer firmware and worked with sensor data. Our team successfully completed a 50-meter payload drop test with parachute deployment and onboard imaging.
+**CanSat · Egyptian Space Agency** — Modified embedded onboard-computer firmware and worked with sensor measurements. Our team successfully completed a 50-meter payload drop test with parachute-assisted descent, deployment, and onboard image acquisition.
 
-**RobEn · UAVs** — Worked with a team developing uncrewed aerial vehicles across fixed-wing and multicopter configurations.
+**RobEn · UAVs** — Worked with a UAV development team spanning fixed-wing and multirotor aircraft architectures.
 
-**Lumiere · Orbital-debris research** — Investigated detection, localization, and tracking using computer vision, with an emphasis on computational efficiency.
+**Lumiere · Orbital-debris research** — Investigated computer-vision methods for orbital-debris detection, spatial localization, and temporal tracking, with an emphasis on computational efficiency.
 
 ## Engineering interests
 
-- **Flight mechanics and control** — Aircraft dynamics, stability, feedback, and actuator constraints.
-- **Spacecraft dynamics and orbital mechanics** — Attitude motion, trajectories, and orbital maneuvers.
-- **Computational engineering** — Physics-based modeling, numerical methods, design optimization, and verification with MATLAB and Python.
+- **Flight dynamics and control theory** — Nonlinear rigid-body dynamics, dynamic stability, closed-loop feedback, actuator saturation, and integral anti-windup.
+- **Astrodynamics and spacecraft attitude dynamics** — Two-body orbital propagation, impulsive maneuver design, quaternion kinematics, and constrained reaction-wheel torque allocation.
+- **Computational aerostructural mechanics** — Lifting-line aerodynamics, Euler–Bernoulli beam theory, aeroelastic coupling, modal analysis, and linearized buckling.
+- **Scientific computing and numerical optimization** — Numerical integration, discretization and convergence analysis, constrained optimization, and computational verification using MATLAB and Python.
 
 ## Software and prototyping
 
-- **Embedded systems** — Arduino firmware and hardware prototyping, C/C++ programming, and Linux development.
+- **Embedded systems** — Microcontroller firmware, sensor-data acquisition, C/C++ systems programming, and Linux development.
 - **Software engineering** — Web interfaces with React, Next.js, and Quasar; backend development with Node.js and Express.
 - **Design and visualization** — 3D modeling and interactive environments with Blender and Unity; interface design with Figma.
 
@@ -55,9 +56,9 @@ Tools and technologies I use or explore across engineering and software developm
 
 - [Public repositories](https://github.com/Mohamed-Mostafa-AE?tab=repositories)
 - [Merged pull requests in my public repositories](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AMohamed-Mostafa-AE+user%3AMohamed-Mostafa-AE+is%3Apublic&type=pullrequests)
-- [Engineering reference library](aerospace/README.md) — computational flight-control, aerostructural, and CAD studies with reproducible numerical checks and explicit model assumptions.
-- [Prunex](https://github.com/Mohamed-Mostafa-AE/Prunex) — a free chess learning platform for play and move analysis, powered by a C++20 engine.
-- [Orbital phasing exercise and verification](rendezvous/README.md) — a two-body orbital mechanics exercise with analytical and numerical cross-checks.
+- [Engineering reference library](aerospace/README.md) — reference studies in constrained nonlinear feedback control, coupled lifting-line/beam analysis, structural eigenvalue problems, and parametric CAD, with reproducible verification and explicit model assumptions.
+- [Prunex](https://github.com/Mohamed-Mostafa-AE/Prunex) — a free chess learning platform for play and move analysis, powered by a C++20/WebAssembly engine with alpha–beta-pruned negamax search.
+- [Orbital phasing exercise and verification](rendezvous/README.md) — an educational two-body phasing model, cross-checking Keplerian analytical solutions against fourth-order Runge–Kutta propagation.
 
 ## Contact
 
