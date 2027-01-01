@@ -12,11 +12,11 @@ My central interest is the translation of physical phenomena into mathematical m
 
 ## Experience
 
-**CanSat · Egyptian Space Agency** — Modified embedded onboard-computer firmware and worked with sensor measurements. Our team successfully completed a 50-meter payload drop test with parachute-assisted descent, deployment, and onboard image acquisition.
+**CanSat · Egyptian Space Agency** — Modified microcontroller-based onboard-computer firmware and worked with sensor-data acquisition. Our team successfully completed a 50-meter payload drop test, demonstrating parachute deployment and onboard image acquisition.
 
-**RobEn · UAVs** — Worked with a UAV development team spanning fixed-wing and multirotor aircraft architectures.
+**RobEn · UAVs** — Contributed to UAV software development, including proportional–integral–derivative (PID) feedback-control systems, flight-control logic, and detection software within a team developing fixed-wing and multirotor aircraft architectures.
 
-**Lumiere · Orbital-debris research** — Investigated computer-vision methods for orbital-debris detection, spatial localization, and temporal tracking, with an emphasis on computational efficiency.
+**Lumiere · Orbital-debris research** — Investigated computational methods for orbital-debris detection, spatial localization, and temporal tracking from imagery, with an emphasis on algorithmic efficiency.
 
 ## Engineering interests
 

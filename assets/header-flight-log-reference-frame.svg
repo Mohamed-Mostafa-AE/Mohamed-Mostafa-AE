@@ -17,7 +17,7 @@
   <text x="975" y="37" fill="#a1a2a8" text-anchor="end" font-size="12" letter-spacing="1.9">ENGINEERING PORTFOLIO</text>
 </g>
 <!-- Exact user-supplied portrait, positioned in the log -->
-<g transform="translate(18 60) scale(.84)">  <clipPath id="photo"><circle cx="172.5" cy="185.5" r="151.5"/></clipPath>
+<g transform="translate(4.2 45.2) scale(.92)">  <clipPath id="photo"><circle cx="172.5" cy="185.5" r="151.5"/></clipPath>
 <circle cx="172.5" cy="185.5" r="151.5" fill="#161617"/>
 <g clip-path="url(#photo)" font-family="Consolas, Liberation Mono, monospace" font-size="5.872" xml:space="preserve" aria-hidden="true">
 <text y="38.489">
@@ -4534,8 +4534,8 @@
 <!-- Identity and actual areas of study -->
 <g font-family="Neue Haas Grotesk Display Pro, Neue Haas Grotesk, Arial, Liberation Sans, sans-serif">
   <text x="342" y="108" fill="#bd4760" font-size="13" font-weight="700" letter-spacing="1.4">MISSION PROFILE</text>
-  <text x="339" y="166" fill="#f2f2f3" font-size="48" letter-spacing="-1.65">Mohamed</text>
-  <text x="339" y="221" fill="#f2f2f3" font-size="57" font-weight="400" letter-spacing="-1.8">Mostafa</text>
+  <text x="339" y="166" fill="#f2f2f3" font-size="44" font-weight="400" letter-spacing="-1.5">Mohamed</text>
+  <text x="339" y="221" fill="#f2f2f3" font-size="52" font-weight="400" letter-spacing="-1.65">Mostafa</text>
   <text x="343" y="255" fill="#cbccd0" font-size="21">Aerospace &amp; software</text>
   <path d="M343 282H728" stroke="#45464b"/>
   <text x="343" y="310" fill="#a7a8ac" font-size="14">Flight mechanics</text>
