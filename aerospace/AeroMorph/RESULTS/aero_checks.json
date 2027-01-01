@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Elliptical-planform ideal efficiency",
+    "actual": 2.220446049250313e-16,
+    "criterion": "absolute difference < 1e-10",
+    "pass_": true
+  },
+  {
+    "name": "Coupled lifting-line collocation refinement",
+    "actual": 0.00025947130489656356,
+    "criterion": "relative induced drag change < 0.02",
+    "pass_": true
+  },
+  {
+    "name": "Spanwise integrated lift vs target",
+    "actual": 0.00026684504783036633,
+    "criterion": "relative error < 0.003",
+    "pass_": true
+  },
+  {
+    "name": "Aeroelastic fixed-point convergence",
+    "actual": 8.137793386202297e-10,
+    "criterion": "twist residual < 1e-8 rad",
+    "pass_": true
+  }
+]

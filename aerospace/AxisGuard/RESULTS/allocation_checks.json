@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Active-set allocation vs SciPy lsq_linear, 40 demands",
+    "actual": 4.439131530802504e-10,
+    "criterion": "objective absolute difference < 1e-7",
+    "pass_": true
+  },
+  {
+    "name": "Actuator torque bounds, 32 runs",
+    "actual": 0.003,
+    "criterion": "peak \u2264 0.003 N m",
+    "pass_": true
+  },
+  {
+    "name": "Wheel momentum bounds, 32 runs",
+    "actual": 0.004392891789171131,
+    "criterion": "peak \u2264 0.018 N m s",
+    "pass_": true
+  }
+]

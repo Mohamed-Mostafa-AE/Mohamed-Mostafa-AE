@@ -1,0 +1,26 @@
+object,label,finish,feature,volume_mm3,cx_mm,cy_mm,cz_mm
+Component,Central support envelope,case,Part::Feature,14137.166941,-0.0,0.0,-0.0
+Component001,Wheel 1 support,rail,Part::Feature,428.384864,12.946641,12.946641,12.946641
+Component002,Wheel 1 backplate,alloy,Part::Cylinder,1815.840554,17.897858,17.897858,17.897858
+Component005,Wheel 1 housing,case,Part::Cut,2613.805088,22.227985,22.227985,22.227985
+Component008,Wheel 1 rotor,rotor,Part::Cut,3958.406744,21.93931,21.93931,21.93931
+Component009,Wheel 1 shaft,gold,Part::Cylinder,395.840674,22.51666,22.51666,22.51666
+Component012,Wheel 1 cover,alloy,Part::Cut,1610.066235,26.558112,26.558112,26.558112
+Component013,Wheel 2 support,rail,Part::Feature,428.384865,-12.946641,-12.946641,12.946641
+Component014,Wheel 2 backplate,alloy,Part::Cylinder,1815.840554,-17.897858,-17.897858,17.897858
+Component017,Wheel 2 housing,case,Part::Cut,2613.805088,-22.227985,-22.227985,22.227985
+Component020,Wheel 2 rotor,rotor,Part::Cut,3958.406744,-21.93931,-21.93931,21.93931
+Component021,Wheel 2 shaft,gold,Part::Cylinder,395.840674,-22.51666,-22.51666,22.51666
+Component024,Wheel 2 cover,alloy,Part::Cut,1610.066235,-26.558112,-26.558112,26.558112
+Component025,Wheel 3 support,rail,Part::Feature,428.384866,-12.946641,12.946641,-12.946641
+Component026,Wheel 3 backplate,alloy,Part::Cylinder,1815.840554,-17.897858,17.897858,-17.897858
+Component029,Wheel 3 housing,case,Part::Cut,2613.805088,-22.227985,22.227985,-22.227985
+Component032,Wheel 3 rotor,rotor,Part::Cut,3958.406744,-21.93931,21.93931,-21.93931
+Component033,Wheel 3 shaft,gold,Part::Cylinder,395.840674,-22.51666,22.51666,-22.51666
+Component036,Wheel 3 cover,alloy,Part::Cut,1610.066235,-26.558112,26.558112,-26.558112
+Component037,Wheel 4 support,rail,Part::Feature,428.384867,12.946641,-12.946641,-12.946641
+Component038,Wheel 4 backplate,alloy,Part::Cylinder,1815.840554,17.897858,-17.897858,-17.897858
+Component041,Wheel 4 housing,case,Part::Cut,2613.805088,22.227985,-22.227985,-22.227985
+Component044,Wheel 4 rotor,rotor,Part::Cut,3958.406744,21.93931,-21.93931,-21.93931
+Component045,Wheel 4 shaft,gold,Part::Cylinder,395.840674,22.51666,-22.51666,-22.51666
+Component048,Wheel 4 cover,alloy,Part::Cut,1610.066235,26.558112,-26.558112,-26.558112
