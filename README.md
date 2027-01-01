@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header-flight-log.svg" alt="Mohamed Mostafa — flight log, aerospace and software" width="100%">
+  <img src="assets/header-flight-log-polished.svg" alt="Mohamed Mostafa — flight log, aerospace and software" width="100%">
 </p>
 
 [Pinned aerospace studies](#pinned-aerospace-studies) · [Experience](#experience) · [Engineering interests](#engineering-interests) · [Technical toolkit](#technical-toolkit) · [GitHub work](#github-work) · [Contact](#contact)
@@ -8,8 +8,8 @@
 
 | [**AxisGuard**](aerospace/AxisGuard/README.md) | [**AeroMorph**](aerospace/AeroMorph/README.md) |
 | --- | --- |
-| Spacecraft attitude dynamics, reaction-wheel torque allocation and PID / anti-windup. | Coupled lifting-line aerodynamics, beam mechanics and wing-spar optimization. |
-| [CAD assembly](aerospace/AxisGuard/CAD/AG04_Wheels.FCStd) · [Control model](aerospace/AxisGuard/SOLVERS/pid_axis.py) · [Results](aerospace/AxisGuard/RESULTS/pid_metrics.csv) | [CAD assembly](aerospace/AeroMorph/CAD/AM12_Wing.FCStd) · [Coupled model](aerospace/AeroMorph/SOLVERS/aero.py) · [Results](aerospace/AeroMorph/RESULTS/load_study.csv) |
+| Spacecraft dynamics and nonlinear UAV flight control: 201 evaluation runs comparing PD, PID and anti-windup. | Coupled lifting-line aerodynamics, beam mechanics and wing-spar optimization. |
+| [UAV study](aerospace/AxisGuard/UAV/README.md) · [PID simulation](aerospace/AxisGuard/UAV/simulate.py) · [UAV results](aerospace/AxisGuard/UAV/RESULTS/summary.json) · [Spacecraft CAD](aerospace/AxisGuard/CAD/AG04_Wheels.FCStd) | [CAD assembly](aerospace/AeroMorph/CAD/AM12_Wing.FCStd) · [Coupled model](aerospace/AeroMorph/SOLVERS/aero.py) · [Results](aerospace/AeroMorph/RESULTS/load_study.csv) |
 
 <sub>AI-assisted computational engineering reference studies, including editable CAD and numerical verification; not validated flight systems or independent research claims.</sub>
 

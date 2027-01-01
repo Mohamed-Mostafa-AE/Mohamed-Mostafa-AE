@@ -1,4 +1,13 @@
-# AxisGuard — spacecraft attitude dynamics and constrained control
+# AxisGuard — aerospace attitude dynamics and constrained control
+
+## Studies
+
+- [**UAV control benchmark**](UAV/README.md) — nonlinear planar multirotor with cascaded PD/PID/anti-windup, 201 paired and stress-test evaluation runs, independent numerical verification, trace exports and uncertainty analysis.
+- **Spacecraft attitude dynamics** — the original reaction-wheel CAD and quaternion PD study documented below.
+
+---
+
+## Spacecraft attitude control
 
 ![Reaction-wheel CAD concept](CAD/preview.png)
 

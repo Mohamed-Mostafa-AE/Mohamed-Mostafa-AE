@@ -1,0 +1,68 @@
+Saturation stress: {
+  "PD": {
+    "RMSE_m": 1.6095941429511649,
+    "tail_m": 0.40874999999948103,
+    "min_altitude_m": 0.6288741615113038,
+    "limited_pct": 5.390931810067833,
+    "peak_altitude_m": 6.595980723897978,
+    "peak_integral_accel_z_m_s2": 0.0
+  },
+  "PID": {
+    "RMSE_m": 1.7783392249266696,
+    "tail_m": 0.005948901584083677,
+    "min_altitude_m": 0.6595712187504423,
+    "limited_pct": 6.890396287040343,
+    "peak_altitude_m": 8.93430070796123,
+    "peak_integral_accel_z_m_s2": 7.841183630938971
+  },
+  "PID-AW": {
+    "RMSE_m": 1.6483388688950482,
+    "tail_m": 0.0061305927042032415,
+    "min_altitude_m": 0.6595712187504423,
+    "limited_pct": 4.141378079257408,
+    "peak_altitude_m": 6.893340786039798,
+    "peak_integral_accel_z_m_s2": 5.233528097658592
+  }
+}
+{
+  "PD": {
+    "n": 64,
+    "pass": 37,
+    "wilson_95_interval": [
+      0.456100315400829,
+      0.6913021752565451
+    ],
+    "median_RMSE_m": 0.8644436282077679,
+    "p95_RMSE_m": 0.9591270605770804,
+    "median_tail_m": 0.37861808500155897,
+    "max_tail_m": 0.5775523854331761,
+    "median_limited_pct": 0.6604784005712245
+  },
+  "PID": {
+    "n": 64,
+    "pass": 64,
+    "wilson_95_interval": [
+      0.9433759402071946,
+      1.0
+    ],
+    "median_RMSE_m": 0.8438954990759219,
+    "p95_RMSE_m": 0.8754513697935633,
+    "median_tail_m": 0.2182514413846926,
+    "max_tail_m": 0.257121952806743,
+    "median_limited_pct": 0.7854337736522671
+  },
+  "PID-AW": {
+    "n": 64,
+    "pass": 64,
+    "wilson_95_interval": [
+      0.9433759402071946,
+      1.0
+    ],
+    "median_RMSE_m": 0.8406737586283527,
+    "p95_RMSE_m": 0.8823814462772898,
+    "median_tail_m": 0.21945108165810326,
+    "max_tail_m": 0.25757699472672885,
+    "median_limited_pct": 0.7497322384862549
+  }
+}
+PASS: dynamics, motor solution, refinement, local linearization, actuator bounds

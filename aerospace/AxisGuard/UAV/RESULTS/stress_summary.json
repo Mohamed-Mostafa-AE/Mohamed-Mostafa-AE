@@ -1,0 +1,26 @@
+{
+  "PD": {
+    "RMSE_m": 1.6095941429511649,
+    "tail_m": 0.40874999999948103,
+    "min_altitude_m": 0.6288741615113038,
+    "limited_pct": 5.390931810067833,
+    "peak_altitude_m": 6.595980723897978,
+    "peak_integral_accel_z_m_s2": 0.0
+  },
+  "PID": {
+    "RMSE_m": 1.7783392249266696,
+    "tail_m": 0.005948901584083677,
+    "min_altitude_m": 0.6595712187504423,
+    "limited_pct": 6.890396287040343,
+    "peak_altitude_m": 8.93430070796123,
+    "peak_integral_accel_z_m_s2": 7.841183630938971
+  },
+  "PID-AW": {
+    "RMSE_m": 1.6483388688950482,
+    "tail_m": 0.0061305927042032415,
+    "min_altitude_m": 0.6595712187504423,
+    "limited_pct": 4.141378079257408,
+    "peak_altitude_m": 6.893340786039798,
+    "peak_integral_accel_z_m_s2": 5.233528097658592
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "PID minus PD": {
+    "mean_RMSE_difference_m": -0.0203865325510815,
+    "percentile_bootstrap_95_interval_m": [
+      -0.03251007872843201,
+      -0.008274946662528529
+    ]
+  },
+  "PID-AW minus PID": {
+    "mean_RMSE_difference_m": -0.00493903033072406,
+    "percentile_bootstrap_95_interval_m": [
+      -0.006660324462585306,
+      -0.003246077095185466
+    ]
+  },
+  "PID-AW minus PD": {
+    "mean_RMSE_difference_m": -0.02532556288180556,
+    "percentile_bootstrap_95_interval_m": [
+      -0.038667607298212864,
+      -0.012104895598901981
+    ]
+  }
+}
