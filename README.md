@@ -55,4 +55,4 @@ I'm an aspiring aerospace engineer and software developer. I'm interested in how
 
 ## Contact
 
-[Find me on GitHub as @Mohamed-Mostafa-AE](https://github.com/Mohamed-Mostafa-AE)
+[Connect with me on LinkedIn](https://www.linkedin.com/in/mo-most/)
