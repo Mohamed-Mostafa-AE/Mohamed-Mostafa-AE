@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header-identity-card.svg" alt="Mohamed Mostafa — ASCII portrait, aerospace and software" width="100%">
+  <img src="assets/header-flight-log.svg" alt="Mohamed Mostafa — flight log, aerospace and software" width="100%">
 </p>
 
 [Pinned aerospace studies](#pinned-aerospace-studies) · [Experience](#experience) · [Engineering interests](#engineering-interests) · [Technical toolkit](#technical-toolkit) · [GitHub work](#github-work) · [Contact](#contact)
