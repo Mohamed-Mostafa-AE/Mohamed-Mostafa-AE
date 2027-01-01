@@ -4535,7 +4535,7 @@
 <g font-family="Neue Haas Grotesk Display Pro, Neue Haas Grotesk, Arial, Liberation Sans, sans-serif">
   <text x="342" y="108" fill="#bd4760" font-size="13" font-weight="700" letter-spacing="1.4">MISSION PROFILE</text>
   <text x="339" y="166" fill="#f2f2f3" font-size="48" letter-spacing="-1.65">Mohamed</text>
-  <text x="339" y="221" fill="#f2f2f3" font-size="57" font-weight="700" letter-spacing="-1.8">Mostafa</text>
+  <text x="339" y="221" fill="#f2f2f3" font-size="57" font-weight="400" letter-spacing="-1.8">Mostafa</text>
   <text x="343" y="255" fill="#cbccd0" font-size="21">Aerospace &amp; software</text>
   <path d="M343 282H728" stroke="#45464b"/>
   <text x="343" y="310" fill="#a7a8ac" font-size="14">Flight mechanics</text>
