@@ -49,8 +49,8 @@ PostgreSQL · MySQL · SQLite · Firebase · Microsoft Azure · Google Cloud
 | --- | --- |
 | **CanSat** | Egyptian Space Agency development experience; modified Arduino onboard firmware and worked with sensor data. Team payload completed a 50 m drop test with parachute deployment and onboard imaging. |
 | **Orbital-debris research** | Lumiere research project investigating computer-vision detection, localization and tracking, with attention to computational efficiency. |
-| [**Prunex**](https://github.com/Mohamed-Mostafa-AE/Prunex) | C++20 chess engine, legal move generation, iterative-deepening search, UCI and a WebAssembly build. [Search implementation notes](https://github.com/Mohamed-Mostafa-AE/Prunex/blob/main/docs/search-kernel.md) |
-| [**Mars Society Egypt**](https://github.com/Mohamed-Mostafa-AE/Mars-Society-Egypt) | React/TypeScript site and interactive WebGL planetary visualization; documentation distinguishes rendered imagery from scientific topography. |
+| [**Prunex**](https://github.com/Mohamed-Mostafa-AE/Prunex) | C++20 chess engine, legal move generation, iterative-deepening search, UCI and a WebAssembly build. [Live demo](https://prunex-play.vercel.app/) · [Search implementation notes](https://github.com/Mohamed-Mostafa-AE/Prunex/blob/main/docs/search-kernel.md) |
+| **Mars Society Egypt** (repository private) | React/TypeScript site and interactive WebGL planetary visualization; documentation distinguishes rendered imagery from scientific topography. |
 
 ## Catch the satellite
 
