@@ -1,7 +1,7 @@
 # AxisGuard / UAV control benchmark
 ### Nonlinear planar flight dynamics, cascaded PID and constrained actuator allocation
 
-This reproducible, simulation-only study compares PD, PID and PID with back-calculation anti-windup on an underactuated multirotor restricted to a vertical plane. It is an AI-assisted engineering reference model, not physical flight-test evidence or a claim of original independent research. The actuator and vehicle numbers are explicit assumptions, not identified hardware parameters.
+This reproducible, simulation-only study compares PD, PID and PID with back-calculation anti-windup on an underactuated multirotor restricted to a vertical plane. It is an externally assisted engineering reference model, not independently authored, physical flight-test evidence or original independent research. The actuator and vehicle numbers are explicit assumptions, not identified hardware parameters.
 
 ![Coupled UAV response](RESULTS/coupled-response.svg)
 
@@ -114,6 +114,7 @@ python plot_results.py
 
 - Russ Tedrake, [Underactuated Robotics, Ch. 3: Quadrotors](https://underactuated.mit.edu/acrobot.html). Planar rigid-body modeling precedent; this implementation adds assumed drag, motor lag and saturation.
 - D. Mellinger and V. Kumar, [Minimum snap trajectory generation and control for quadrotors](https://doi.org/10.1109/ICRA.2011.5980409), ICRA 2011. Context for nonlinear quadrotor dynamics and trajectory tracking; this study is not a replication of their minimum-snap method.
+- Åström & Rundqwist (1989), [Integrator windup and how to avoid it](https://cse.lab.imtlucca.it/~bemporad/teaching/controllodigitale/pdf/Astrom-ACC89.pdf), American Control Conference. Primary reference for back-calculation; the cascaded gains and plant parameters here are assumed study choices.
 - MathWorks, [Anti-windup control using a PID controller](https://www.mathworks.com/help/simulink/slref/anti-windup-control-using-a-pid-controller.html). Standard back-calculation principle.
 
 A genuinely independent follow-on study could identify mass, inertia and actuator dynamics from published benign test data; add sensor noise and estimator dynamics; compare alternative tuning methods on a disjoint evaluation set; and document failures. The present study is an inspectable starting point, not hardware validation or doctoral research.

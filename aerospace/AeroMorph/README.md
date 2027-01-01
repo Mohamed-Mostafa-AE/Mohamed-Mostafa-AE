@@ -2,7 +2,7 @@
 
 ![Native CAD wing skeleton preview](CAD/preview.png)
 
-A reduced-order aerospace design reference study: size a tubular wing spar while accounting for the connection between spanwise loading, aerodynamic twist, structural stiffness and mass. AI-assisted prototype; no wind-tunnel, flight, or structural-test data.
+A reduced-order aerospace design reference study: size a tubular wing spar while accounting for the connection between spanwise loading, aerodynamic twist, structural stiffness and mass. Externally assisted reference prototype, not independently authored; no wind-tunnel, flight, or structural-test data.
 
 ## Model
 
@@ -54,9 +54,14 @@ python SOLVERS/limits.py
 
 CAD edits do not automatically propagate into the numerical model. The solver excludes skin and rib mass, discrete joints, composite layups, stall, viscous effects beyond prescribed profile drag, flutter, and fatigue. No factor of safety or certification is claimed.
 
+
+### Reproducibility audit — 1 January 2027
+
+Source revision `6d57087e3110b1c8d5767650e01c252bf7b596af`: on Python 3.12.16, NumPy 2.3.5 and SciPy 1.17.0, reran the optimization, wing review, 48-case load study and constraint root solves. The generated `wing_release.json`, `wing_review.csv` and `load_study.csv` reproduced byte-for-byte. The fresh optimization and all four check values matched the published summaries. The finest-grid intersection again printed 1.1358221×. No CAD runtime or physical test was performed in this audit.
+
 ## References
 
-- Phillips & Snyder (2000), [Modern adaptation of Prandtl's classic lifting-line theory](https://doi.org/10.2514/2.2649).
+- Phillips & Snyder (2000), [Modern adaptation of Prandtl's classic lifting-line theory](https://doi.org/10.2514/2.2649). Literature context: this reference generalizes lifting-line theory; this repository implements a simpler classical unswept Fourier formulation, not the generalized method.
 - Jasa, Hwang & Martins (2018), [Open-source coupled aerostructural optimization using Python](https://doi.org/10.1007/s00158-018-1912-8). This study uses classical Fourier lifting-line and beam integration, not OpenAeroStruct's VLM/FEA or coupled adjoint.
 
 ## Independent extension

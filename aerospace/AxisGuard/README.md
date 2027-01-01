@@ -13,7 +13,7 @@
 
 A computational engineering reference study of spacecraft attitude stabilization. The original four-wheel model is **quaternion PD**, not PID; the separate one-axis experiment below compares PD, PID and PID with back-calculation.
 
-**Status:** AI-assisted design and numerical reference model; not an independently conducted experiment, flight software, or qualified hardware. Input inertias and wheel limits are assumed, not measured from this CAD.
+**Status:** Externally assisted design and numerical reference model; not independently authored or an independently conducted experiment, flight software, or qualified hardware. Input inertias and wheel limits are assumed, not measured from this CAD.
 
 ## Four-wheel allocation
 
@@ -72,9 +72,15 @@ python SOLVERS/pid_axis.py
 
 The full quaternion time histories are regenerated locally. Saved summaries and PID plots are model outputs. The wheel CAD was previously reopened and checked in FreeCAD; it is a schematic assembly, not a manufacturing drawing.
 
+
+### Reproducibility audit — 1 January 2027
+
+Source revision `77bbd92ab4a30b29ea435b1f4e9b22948275c36b`: on Python 3.12.16, NumPy 2.3.5 and SciPy 1.17.0, the four-wheel solver, allocation summary, one-axis PID solver and all 201 UAV evaluation runs were rerun. All three spacecraft summary/check files and all 12 UAV numerical CSV/JSON artifacts reproduced byte-for-byte. The model's built-in actuator, momentum, conservation, equilibrium, refinement and local linearization checks passed. This is computational verification, not experimental validation; CAD and MATLAB/Simulink runtimes were not rechecked in this audit.
+
 ## References
 
 - Cao, Yue, Liu & Wu (2016), [Time efficient spacecraft maneuver using constrained torque distribution](https://doi.org/10.1016/j.actaastro.2016.03.026). Method precedent, not a replication.
+- Åström & Rundqwist (1989), [Integrator windup and how to avoid it](https://cse.lab.imtlucca.it/~bemporad/teaching/controllodigitale/pdf/Astrom-ACC89.pdf), American Control Conference. Primary reference for actuator saturation and back-calculation/tracking.
 - MathWorks, [Anti-windup control using PID Controller block](https://www.mathworks.com/help/simulink/slref/anti-windup-control-using-a-pid-controller.html). Standard back-calculation principle.
 
 ## Independent extension
